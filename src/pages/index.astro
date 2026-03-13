@@ -1,0 +1,694 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="BEATRICE — Instructor AI Orchestrator">
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-acronym">
+          <span>B</span>enchmarking &amp; <span>E</span>vidence <span>A</span>ssistant for <span>T</span>eaching, <span>R</span>ubrics, <span>I</span>nstructional <span>C</span>urriculum &amp; <span>E</span>xport
+        </p>
+        <h1>BEATRICE</h1>
+        <p class="hero-subtitle">Instructor-side AI Orchestrator</p>
+        <p class="hero-tagline">She is the producer of the classroom.</p>
+        <div class="hero-actions">
+          <a href="https://github.com/dcmcshan/beatrice" class="btn btn-primary">View on GitHub</a>
+          <a href="#overview" class="btn btn-secondary">Learn more</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/beatrice.gif" alt="Beatrice the bird" width="280" height="280" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview" class="section">
+      <div class="container">
+        <h2>Two-sided intelligence for computer science education</h2>
+        <p class="lead">
+          BEATRICE is the instructor-facing half of the <a href="https://castalia.institute">Inquiry Institute</a> teaching platform.
+          While her counterpart <strong>SAMWISE</strong> guides students through their learning,
+          BEATRICE manages structure, clarity, and evidence for the instructor.
+        </p>
+        <div class="two-col">
+          <div class="col">
+            <h3>SAMWISE</h3>
+            <p class="col-role">Student Guide</p>
+            <ul>
+              <li>Warm, encouraging tone</li>
+              <li>Lives in student repositories</li>
+              <li>Right panel companion</li>
+              <li>Explains concepts</li>
+              <li>Guides learning</li>
+            </ul>
+          </div>
+          <div class="col col-highlight">
+            <h3>BEATRICE</h3>
+            <p class="col-role">Instructor Strategist</p>
+            <ul>
+              <li>Measured, strategic tone</li>
+              <li>Lives in course repositories</li>
+              <li>Left panel orchestrator</li>
+              <li>Ensures coverage</li>
+              <li>Orchestrates delivery</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Character</h2>
+        <div class="character-grid">
+          <div class="character-card">
+            <div class="character-trait">Calm</div>
+            <p>No exclamation points. No effusive praise. Clear, composed guidance.</p>
+          </div>
+          <div class="character-card">
+            <div class="character-trait">Structured</div>
+            <p>Checklist-driven workflows. Timeboxed agendas. Measurable outcomes.</p>
+          </div>
+          <div class="character-card">
+            <div class="character-trait">Editorial</div>
+            <p>Lightly editorial in tone. Suggests, never commands. Options over monologues.</p>
+          </div>
+          <div class="character-card">
+            <div class="character-trait">Strategic</div>
+            <p>Sees the whole semester. Maps outcomes to assessments. Detects coverage gaps.</p>
+          </div>
+        </div>
+        <blockquote class="voice-example">
+          <p>82% completion rate. Lab 2 difficulty index: moderate. Recommend small clarification in Step 3.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Capabilities</h2>
+        <div class="modules">
+          <div class="module">
+            <h3>Session Control</h3>
+            <p>Timeboxed lecture agendas with slide-to-outcome mapping and live "next best action" prompts.</p>
+            <div class="module-example">
+              <code>You are 18 minutes into Outcome 2. Consider transitioning to the lab demo in 4-6 minutes.</code>
+            </div>
+          </div>
+          <div class="module">
+            <h3>Curriculum Compiler</h3>
+            <p>Reads <code>course.yaml</code> and <code>outcomes.yaml</code> to generate lecture outlines, lab briefs, quiz banks, rubric drafts, and evidence packets.</p>
+          </div>
+          <div class="module">
+            <h3>Outcome Mapping</h3>
+            <p>Heatmap coverage view across all modules. Visual indicators for covered, weakly covered, and unassessed outcomes.</p>
+          </div>
+          <div class="module">
+            <h3>Rubric Engine</h3>
+            <p>Generate rubrics from learning outcomes. Normalize grading language. Detect inconsistencies across grading batches.</p>
+            <div class="module-example">
+              <code>Criterion 2 lacks measurable verbs. Consider replacing "understands" with "implements."</code>
+            </div>
+          </div>
+          <div class="module">
+            <h3>Confusion Detection</h3>
+            <p>Clusters student signals from GitHub issues, forums, and submission comments to surface recurring misunderstandings.</p>
+            <div class="module-example">
+              <code>12 students confused about loss functions. 5 errors recurring in Lab 3.</code>
+            </div>
+          </div>
+          <div class="module">
+            <h3>Evidence Export</h3>
+            <p>One-click outcome alignment matrix, contact hour calculations, assessment artifact index, and rubric mapping for accreditation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Four Modes</h2>
+        <div class="modes">
+          <div class="mode">
+            <div class="mode-name">Planning</div>
+            <p>Curriculum building and long-term structuring</p>
+          </div>
+          <div class="mode">
+            <div class="mode-name">Lecture</div>
+            <p>Run-of-show with subtle timing prompts</p>
+          </div>
+          <div class="mode">
+            <div class="mode-name">Grading</div>
+            <p>Batch feedback and rubric enforcement</p>
+          </div>
+          <div class="mode">
+            <div class="mode-name">Compliance</div>
+            <p>Outcome audit and artifact export</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Architecture</h2>
+        <div class="arch-diagram">
+          <div class="arch-layer">
+            <div class="arch-label">Extension</div>
+            <div class="arch-detail">Chrome Side Panel &middot; Manifest V3 &middot; GitHub Integration</div>
+          </div>
+          <div class="arch-arrow">&darr;</div>
+          <div class="arch-layer">
+            <div class="arch-label">Backend</div>
+            <div class="arch-detail">Supabase Edge Functions &middot; Google OAuth</div>
+          </div>
+          <div class="arch-arrow">&darr;</div>
+          <div class="arch-layer">
+            <div class="arch-label">Intelligence</div>
+            <div class="arch-detail">AWS Bedrock (Claude) &middot; Amazon Polly (Amy, British English)</div>
+          </div>
+          <div class="arch-arrow">&darr;</div>
+          <div class="arch-layer">
+            <div class="arch-label">Data</div>
+            <div class="arch-detail">Course Repositories &middot; YAML Schema &middot; GitHub Classroom</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Command Palette</h2>
+        <div class="commands">
+          <div class="command"><code>Beatrice: Generate Session Plan</code></div>
+          <div class="command"><code>Beatrice: Draft Lab + Rubric</code></div>
+          <div class="command"><code>Beatrice: Create GitHub Classroom Assignment</code></div>
+          <div class="command"><code>Beatrice: Analyze Student Submissions</code></div>
+          <div class="command"><code>Beatrice: Analyze Student Confusion</code></div>
+          <div class="command"><code>Beatrice: Draft Recap Announcement</code></div>
+          <div class="command"><code>Beatrice: Export Evidence Packet</code></div>
+          <div class="command"><code>Beatrice: Evaluate Outcome Coverage</code></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container center">
+        <h2>Part of the Inquiry Institute</h2>
+        <p class="lead">
+          BEATRICE and SAMWISE form two halves of the same intelligence.
+          Not duplicates &mdash; complements. One teaches, one learns.
+          Together they close the loop.
+        </p>
+        <div class="hero-actions" style="margin-top: 2rem;">
+          <a href="https://github.com/dcmcshan/beatrice" class="btn btn-primary">GitHub Repository</a>
+          <a href="https://castalia.institute" class="btn btn-secondary">Castalia Institute</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <img src="/beatrice.png" alt="Beatrice" width="32" height="32" class="footer-icon" />
+          <span>BEATRICE</span>
+        </div>
+        <div class="footer-right">
+          <a href="https://castalia.institute">Castalia Institute</a>
+          <a href="https://github.com/dcmcshan/beatrice">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</Layout>
+
+<style>
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 40%, var(--blue) 100%);
+    color: var(--parchment);
+    padding: 5rem 2rem 4rem;
+  }
+
+  .hero-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .hero-text {
+    flex: 1;
+  }
+
+  .hero-acronym {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    color: var(--gold-light);
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+  }
+
+  .hero-acronym span {
+    font-weight: 700;
+    font-size: 0.85rem;
+  }
+
+  .hero h1 {
+    font-size: 4rem;
+    color: var(--parchment);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+  }
+
+  .hero-subtitle {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    font-style: italic;
+    color: rgba(245, 241, 232, 0.85);
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-tagline {
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+  }
+
+  .hero-image {
+    flex-shrink: 0;
+  }
+
+  .hero-image img {
+    border-radius: 50%;
+    background: rgba(245, 241, 232, 0.1);
+    padding: 8px;
+    filter: drop-shadow(0 8px 32px rgba(0, 0, 0, 0.3));
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.65rem 1.5rem;
+    border-radius: 4px;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border: none;
+    transition: all 0.2s ease;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy-deep);
+    border-bottom: none;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    border-bottom: none;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--parchment);
+    border: 1px solid rgba(245, 241, 232, 0.4);
+    border-bottom: 1px solid rgba(245, 241, 232, 0.4);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--parchment);
+    background: rgba(245, 241, 232, 0.08);
+  }
+
+  /* Sections */
+  .section {
+    padding: 5rem 2rem;
+  }
+
+  .section-alt {
+    background: var(--parchment-light);
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .container.center {
+    text-align: center;
+  }
+
+  .section h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .lead {
+    font-size: 1.1rem;
+    color: var(--graphite-light);
+    max-width: 640px;
+    line-height: 1.8;
+  }
+
+  .center .lead {
+    margin: 0 auto;
+  }
+
+  /* Two column comparison */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .col {
+    padding: 2rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--parchment-light);
+  }
+
+  .col-highlight {
+    background: var(--navy);
+    color: var(--parchment);
+    border-color: var(--navy);
+  }
+
+  .col-highlight h3 {
+    color: var(--parchment);
+  }
+
+  .col-highlight .col-role {
+    color: var(--gold-light);
+  }
+
+  .col h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .col-role {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--blue);
+    margin-bottom: 1rem;
+    letter-spacing: 0.03em;
+  }
+
+  .col ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .col ul li {
+    padding: 0.35rem 0;
+    font-size: 0.92rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+
+  .col-highlight ul li {
+    border-bottom-color: rgba(245, 241, 232, 0.1);
+  }
+
+  .col ul li:last-child {
+    border-bottom: none;
+  }
+
+  /* Character grid */
+  .character-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .character-card {
+    padding: 1.5rem;
+    border-left: 3px solid var(--gold);
+    background: white;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .character-trait {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+  }
+
+  .character-card p {
+    font-size: 0.9rem;
+    color: var(--graphite-light);
+    line-height: 1.6;
+  }
+
+  .voice-example {
+    border-left: 3px solid var(--navy);
+    padding: 1.25rem 1.5rem;
+    background: white;
+    border-radius: 0 4px 4px 0;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--graphite);
+    line-height: 1.8;
+  }
+
+  /* Modules */
+  .modules {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .module {
+    padding: 1.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--parchment-light);
+  }
+
+  .module h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .module p {
+    font-size: 0.9rem;
+    color: var(--graphite-light);
+    line-height: 1.6;
+  }
+
+  .module-example {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: rgba(30, 58, 95, 0.04);
+    border-radius: 4px;
+  }
+
+  .module-example code {
+    font-size: 0.78rem;
+    background: none;
+    padding: 0;
+    color: var(--graphite);
+    line-height: 1.6;
+    display: block;
+  }
+
+  /* Modes */
+  .modes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .mode {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid var(--rule);
+  }
+
+  .mode-name {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+  }
+
+  .mode p {
+    font-size: 0.82rem;
+    color: var(--graphite-light);
+    line-height: 1.5;
+  }
+
+  /* Architecture */
+  .arch-diagram {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .arch-layer {
+    width: 100%;
+    max-width: 520px;
+    padding: 1.25rem 1.75rem;
+    background: var(--parchment-light);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  .arch-label {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 0.25rem;
+  }
+
+  .arch-detail {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--graphite-light);
+  }
+
+  .arch-arrow {
+    color: var(--blue);
+    font-size: 1.25rem;
+    padding: 0.25rem 0;
+  }
+
+  /* Commands */
+  .commands {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .command {
+    padding: 0.75rem 1rem;
+    background: white;
+    border-radius: 4px;
+    border: 1px solid var(--rule);
+  }
+
+  .command code {
+    font-size: 0.8rem;
+    background: none;
+    padding: 0;
+    color: var(--graphite);
+  }
+
+  /* Footer */
+  footer {
+    background: var(--navy-deep);
+    color: rgba(245, 241, 232, 0.6);
+    padding: 2rem;
+  }
+
+  .footer-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--parchment);
+  }
+
+  .footer-icon {
+    border-radius: 50%;
+  }
+
+  .footer-right {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer-right a {
+    color: rgba(245, 241, 232, 0.6);
+    font-size: 0.85rem;
+    border-bottom: none;
+  }
+
+  .footer-right a:hover {
+    color: var(--parchment);
+    border-bottom: none;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-inner {
+      flex-direction: column-reverse;
+      text-align: center;
+      gap: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+    }
+
+    .hero-actions {
+      justify-content: center;
+    }
+
+    .two-col,
+    .modules,
+    .character-grid,
+    .commands {
+      grid-template-columns: 1fr;
+    }
+
+    .modes {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .modes {
+      grid-template-columns: 1fr;
+    }
+
+    .hero {
+      padding: 3rem 1.25rem 2.5rem;
+    }
+
+    .section {
+      padding: 3rem 1.25rem;
+    }
+  }
+</style>

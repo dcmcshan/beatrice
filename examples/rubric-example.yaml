@@ -1,0 +1,41 @@
+criterion: "Implementation Correctness"
+description: "Neural network implements required functionality correctly"
+outcome_id: 1
+
+levels:
+  exceeds:
+    score: 4
+    description: "Implementation is correct, efficient, and includes error handling and edge cases"
+    indicators:
+      - "All test cases pass"
+      - "Code handles edge cases gracefully"
+      - "Time complexity is optimal"
+      - "Memory usage is efficient"
+  
+  meets:
+    score: 3
+    description: "Implementation is correct and handles common cases"
+    indicators:
+      - "All required test cases pass"
+      - "Code works for typical inputs"
+      - "No major bugs present"
+  
+  developing:
+    score: 2
+    description: "Implementation has minor issues but demonstrates understanding"
+    indicators:
+      - "Most test cases pass"
+      - "Logic is generally sound"
+      - "Minor bugs present"
+  
+  beginning:
+    score: 1
+    description: "Implementation has significant issues"
+    indicators:
+      - "Many test cases fail"
+      - "Fundamental misunderstandings present"
+      - "Major bugs present"
+  
+  incomplete:
+    score: 0
+    description: "No meaningful implementation provided"

@@ -1,0 +1,62 @@
+course:
+  code: "CS-401"
+  title: "Deep Learning"
+  term: "Spring 2026"
+  instructor: "Dr. Jane Smith"
+  contact_hours: 45
+  credits: 3
+  description: "Introduction to deep learning architectures, training methodologies, and applications in computer vision and NLP."
+
+schedule:
+  - week: 1
+    topic: "Neural Networks Fundamentals"
+    outcomes: [1, 2]
+    lectures:
+      - title: "Introduction to Neural Networks"
+        duration: 50
+      - title: "Activation Functions"
+        duration: 50
+    labs:
+      - title: "Implement Perceptron"
+        duration: 120
+  
+  - week: 2
+    topic: "Backpropagation"
+    outcomes: [2, 3]
+    lectures:
+      - title: "Gradient Descent"
+        duration: 50
+      - title: "Chain Rule Review"
+        duration: 50
+    labs:
+      - title: "Build MLP from Scratch"
+        duration: 120
+  
+  - week: 3
+    topic: "Convolutional Neural Networks"
+    outcomes: [3, 4]
+    lectures:
+      - title: "Convolution Operation"
+        duration: 50
+      - title: "CNN Architectures"
+        duration: 50
+    labs:
+      - title: "Image Classification with CNNs"
+        duration: 120
+
+assessments:
+  - name: "Weekly Labs"
+    weight: 30
+    type: "formative"
+  
+  - name: "Midterm Project"
+    weight: 25
+    type: "summative"
+  
+  - name: "Final Project"
+    weight: 35
+    type: "summative"
+  
+  - name: "Participation"
+    weight: 10
+    type: "formative"

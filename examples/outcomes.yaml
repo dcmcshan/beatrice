@@ -1,0 +1,54 @@
+outcomes:
+  - id: 1
+    description: "Implement feedforward neural networks from scratch using NumPy"
+    bloom_level: "Apply"
+    assessments: ["Lab 1", "Lab 2"]
+    skills:
+      - "Python programming"
+      - "Linear algebra"
+      - "Algorithm implementation"
+  
+  - id: 2
+    description: "Explain gradient descent optimization algorithms and their convergence properties"
+    bloom_level: "Understand"
+    assessments: ["Quiz 1", "Midterm Project"]
+    skills:
+      - "Calculus"
+      - "Optimization theory"
+      - "Technical communication"
+  
+  - id: 3
+    description: "Design CNN architectures for image classification tasks"
+    bloom_level: "Create"
+    assessments: ["Lab 3", "Final Project"]
+    skills:
+      - "Computer vision"
+      - "Architecture design"
+      - "Model evaluation"
+  
+  - id: 4
+    description: "Evaluate model performance using appropriate metrics and validation techniques"
+    bloom_level: "Evaluate"
+    assessments: ["All Labs", "Final Project"]
+    skills:
+      - "Statistical analysis"
+      - "Model validation"
+      - "Critical thinking"
+  
+  - id: 5
+    description: "Apply transfer learning techniques to solve real-world problems"
+    bloom_level: "Apply"
+    assessments: ["Final Project"]
+    skills:
+      - "PyTorch/TensorFlow"
+      - "Pre-trained models"
+      - "Fine-tuning strategies"
+  
+  - id: 6
+    description: "Collaborate on ML projects using version control and code review practices"
+    bloom_level: "Apply"
+    assessments: ["All Labs", "Final Project"]
+    skills:
+      - "Git/GitHub"
+      - "Code review"
+      - "Team collaboration"
